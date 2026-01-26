@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ziegto" alt="ziegto" /></a> </p>
 
-- 👨‍💻 My site [https://ziegto.tk/](https://ziegto.tk/)
+- 👨‍💻 My site [https://ziegto.tk/](https://www.tomasziegler.cz/)
 
 - 📫 How to reach me **tomas.ziegler@outlook.com**
 
